@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+   
+<header>
+    <h2>Grade<span>Checker</span></h2>
+    <!-- <p>Nigerian Academic Grading System</p> -->
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Academic Grade Checker</h1>
+        <p>Check your academic performance using the Nigerian grading system.</p>
+    </section>
+
+    <section class="checker-card">
+
+        <h2>Select Academic Level</h2>
+        <p class="subtitle">Choose your educational category to get started.</p>
+
+        <div class="level-options">
+
+            <button class="level-btn active" onclick="selectLevel('secondary', this)">
+                Secondary School
+            </button>
+
+            <button class="level-btn" onclick="selectLevel('university', this)">
+                University
+            </button>
+
+            <button class="level-btn" onclick="selectLevel('polytechnic', this)">
+                Polytechnic
+            </button>
+
+        </div>
+
+        <div class="input-section">
+
+            <label for="score" id="input-label">Enter Your Score</label>
+
+            <input type="number" id="score" placeholder="Enter score (0 - 100)">
+
+            <small id="input-hint">Enter a score between 0 and 100.</small>
+
+            <button class="check-btn" onclick="checkGrade()">
+                Check My Grade
+            </button>
+
+        </div>
+
+        <div class="result" id="result">
+
+            <h2>Your Result</h2>
+
+            <div class="result-details">
+
+                <div class="result-box">
+                    <p>Grade / Class</p>
+                    <h3 id="grade">--</h3>
+                </div>
+
+                <div class="result-box">
+                    <p>Remark</p>
+                    <h3 id="remark">--</h3>
+                </div>
+
+            </div>
+
+            <p class="result-message" id="result-message"></p>
+
+        </div>
+
+    </section>
+
+    <section class="grading-info">
+
+        <h2>About Our Grading System</h2>
+
+        <div class="info-cards">
+
+            <div class="info-card">
+                <h3>Secondary School</h3>
+                <p>WAEC/NECO grading system based on scores from 0 to 100.</p>
+            </div>
+
+            <div class="info-card">
+                <h3>University</h3>
+                <p>University classification based on a 5.0 CGPA scale.</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Polytechnic</h3>
+                <p>Polytechnic classification based on a 4.0 GPA scale.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 GradeCheck. Nigerian Academic Grade Checker.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
